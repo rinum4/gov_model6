@@ -1,41 +1,45 @@
 {
   "package": "ARTICLE_14_REVIEW_PACKAGE_P15",
-  "schema_version": 1,
+  "schema_version": 2,
   "hash_algorithm": "SHA-256",
   "manifest_self_hash_omitted": true,
-  "file_count_excluding_manifest": 87,
-  "source_P14_sha256": {
-    "ARTICLE_14_REVISED_MANUSCRIPT_RU.md": "cbe77949ce84d9a3df858747ef5eb0c6ec84e753d78f34ccfbc35feaba6af7dc",
-    "ARTICLE_14_REVISED_SUPPLEMENT_RU.md": "b4cab2816e706107d831de6cdef3fba4b0567cb745c4a130b4f430128765f523",
-    "ARTICLE_14_REVISED_REFERENCES.bib": "8813f7e84df6c379d6134869a10ba647c27b92d6cd6c069b38c7c11f79c6007f"
-  },
+  "file_count_excluding_manifest": 89,
   "pinned_freeze_manifests": {
     "evidence/protocols/ARTICLE_14_P11C_FREEZE_MANIFEST.json": "b7a08eefdb7e047f46ec4f1c15788b3066fd567a82e0a04f32970e82d7331100",
     "evidence/protocols/ARTICLE_14_P12L_MANIFEST.json": "474bbfd8141b8ee7eba8c06cb2924c14c4716918e25212fc6c50ebd2025d2f96"
   },
   "checks": {
-    "internal_markdown_links": 235,
+    "internal_markdown_links": 237,
     "broken_internal_links": 0,
-    "bibliography_records": 11,
-    "registered_doi": 11,
+    "bibliography_records": 12,
+    "registered_doi": 12,
     "doi_not_assigned": 0,
     "p14_metadata_mismatches_corrected": 5,
     "full_text_links_verified": 9,
     "bundled_full_text_works": 1,
     "registered_verdicts_preserved": 7,
     "scientific_body_and_supplement_preserved": true,
-    "new_simulations": false
+    "new_simulations": false,
+    "literature_records_verified_in_P15": 11,
+    "version_doi_release_verified": true,
+    "science_and_frozen_evidence_unchanged": true
   },
   "overlap_status": "RU_REGISTERED_PAIR_MATCHED_EN_REGISTERED_PAIR_BLOCKED",
   "publication_blockers": [
     "Exact registered English SDR REV5.19 manuscript and supplement",
-    "Public deposit and confirmed controlled archive access"
+    "Confirmed controlled access to full archives",
+    "Reconcile Zenodo CC BY 4.0 metadata with the release LICENSE.md"
   ],
   "files": [
     {
       "path": "BIBLIOGRAPHIC_VERIFICATION.csv",
       "bytes": 9418,
       "sha256": "e8e3d5dcea4672510359e5e5ae70d76a3f4d480a0ea84a3633a7bb4e4e7f6932"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 428,
+      "sha256": "77c784be61fcb381b667f413bc1ef46ac5c59cc353db8510bf479da17d0243f7"
     },
     {
       "path": "evidence/analytical/ANALYTICAL_EVIDENCE.json",
@@ -64,8 +68,8 @@
     },
     {
       "path": "evidence/ARCHIVE_ACCESS.md",
-      "bytes": 18877,
-      "sha256": "02031445aa2da89479a2c7de35dfe5def12ea49fc342e947849a2f5bbc91b46a"
+      "bytes": 19012,
+      "sha256": "9dbb0250b78c06a4a2dbe5877e27af5da2cc484c1ab80e9db8edae04fc6fee01"
     },
     {
       "path": "evidence/P12/EVIDENCE_INDEX.json",
@@ -329,18 +333,23 @@
     },
     {
       "path": "MANUSCRIPT_RU.md",
-      "bytes": 116074,
-      "sha256": "fe6dbaa27792ee28dc1e4ad174d0ae96ccb8639aaac3ab9a5fe02818540f3ecb"
+      "bytes": 117117,
+      "sha256": "80f035fecf6e8d2f92cb80852af5186e9973952705cb709068ea3207d331575b"
+    },
+    {
+      "path": "PUBLICATION_METADATA.md",
+      "bytes": 2875,
+      "sha256": "c02664cf7183f8b8dbcc9d0ae84fbfadb6e2f9a39f6666a7e1e7b3d1a3c8e4b0"
     },
     {
       "path": "README.md",
-      "bytes": 3061,
-      "sha256": "c2722bd075ee0156804644aabd83947e4466aa5eb8b5dc4a850c33ba874defff"
+      "bytes": 3771,
+      "sha256": "7b82ce1948d028f1e7cc9cfa09c5c0e03b8a92b34247c3beb5f3b04c7068dbd7"
     },
     {
       "path": "REFERENCES.bib",
-      "bytes": 4713,
-      "sha256": "c1be171c21cf01a998b8ada14b611325cacbfa0813ab598cc9696208058615ab"
+      "bytes": 5099,
+      "sha256": "3c6dc0d32c1b32cafae155a2ce92f88b04cb94a596b9a8b6819b7afbe6eadfb1"
     },
     {
       "path": "sources/README.md",
@@ -359,8 +368,8 @@
     },
     {
       "path": "SUPPLEMENT_RU.md",
-      "bytes": 58355,
-      "sha256": "82a145d4ded99d3dc94c022d9fd295a9a97fd0596f26c22db998af302166cfba"
+      "bytes": 59196,
+      "sha256": "6e8abff365c5aab5ea1429ddad10920da9f1e0604132b1e0bad34c7f1cc59ef6"
     },
     {
       "path": "tables/README.md",
@@ -467,5 +476,28 @@
       "bytes": 2034,
       "sha256": "3e7ac3caba97dd2b7c91eafcefe16e381c2f64ee860e803cc919a429cccfc327"
     }
-  ]
+  ],
+  "source_P14_sha256_at_P15": {
+    "ARTICLE_14_REVISED_MANUSCRIPT_RU.md": "cbe77949ce84d9a3df858747ef5eb0c6ec84e753d78f34ccfbc35feaba6af7dc",
+    "ARTICLE_14_REVISED_SUPPLEMENT_RU.md": "b4cab2816e706107d831de6cdef3fba4b0567cb745c4a130b4f430128765f523",
+    "ARTICLE_14_REVISED_REFERENCES.bib": "8813f7e84df6c379d6134869a10ba647c27b92d6cd6c069b38c7c11f79c6007f"
+  },
+  "package_revision": "P15.1",
+  "deposit": {
+    "doi": "10.5281/zenodo.25436457",
+    "concept_doi": "10.5281/zenodo.25436456",
+    "record_url": "https://zenodo.org/records/25436457",
+    "release_url": "https://github.com/rinum4/gov_model6/releases/tag/v1.0.0",
+    "tag": "v1.0.0",
+    "release_commit": "9289ce6d4a2a7c80ed2698afa1d9ebeffc007583",
+    "resource_type": "Software",
+    "creator_as_registered": "rinum4",
+    "publication_date": "2026-12-20",
+    "member_sha256_match_count": 92,
+    "zenodo_archive_md5": "976b937f84e46fa42b8915d0bbfc815d",
+    "zenodo_archive_sha256": "f59cfa599ab1db104a416a5cfde7b0f1af0306ac80631d21250a0c4c8baf716b",
+    "github_archive_sha256": "1092a669554bc78eba5b4b51af3405654db96b18cd4f6e5bb2832f1d0996bfa4",
+    "deposited_review_archive_sha256": "85d75d5c677ac1507425030781920a065dd4423a398018156e13d411e932ca23",
+    "license_status": "ZENODO_CC_BY_4_0_AND_GITHUB_MIXED_LICENSE_REQUIRE_AUTHOR_RECONCILIATION"
+  }
 }

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "To cite the archived research release, use the Version DOI below."
+title: "rinum4/gov_model6: Institutional Effects under Physical Constraints — Research Release v1.0.0"
+type: software
+authors:
+  - family-names: "rinum4"
+version: "v1.0.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25436457"
+repository-code: "https://github.com/rinum4/gov_model6"
+url: "https://zenodo.org/records/25436457"
