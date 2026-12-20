@@ -1,0 +1,98 @@
+{
+  "1_AUTO_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.03938238940131029,
+    "tagged_unfinished": 0.010617610598689717,
+    "total_commissioned": 0.5173975341919661
+  },
+  "1_AUTO_auto_priority": {
+    "tagged_started": 0.0,
+    "tagged_commissioned": 0.0,
+    "tagged_unfinished": 0.0,
+    "total_commissioned": 0.1624890802896481
+  },
+  "1_REN_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.03938238940131029,
+    "tagged_unfinished": 0.010617610598689717,
+    "total_commissioned": 0.5173975341919661
+  },
+  "1_REN_ren_priority": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.0396809474329034,
+    "tagged_unfinished": 0.0103190525670966,
+    "total_commissioned": 0.8723059880942846
+  },
+  "2_AUTO_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.026849100381520493,
+    "tagged_unfinished": 0.02315089961847951,
+    "total_commissioned": 0.34800163204842816
+  },
+  "2_AUTO_auto_priority": {
+    "tagged_started": 0.0,
+    "tagged_commissioned": 0.0,
+    "tagged_unfinished": 0.0,
+    "total_commissioned": 0.1281884960226224
+  },
+  "2_REN_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.026849100381520493,
+    "tagged_unfinished": 0.02315089961847951,
+    "total_commissioned": 0.34800163204842816
+  },
+  "2_REN_ren_priority": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.027172505278106635,
+    "tagged_unfinished": 0.022827494721893368,
+    "total_commissioned": 0.5678147680742341
+  },
+  "3_AUTO_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.03938238940131029,
+    "tagged_unfinished": 0.010617610598689717,
+    "total_commissioned": 0.5173975341919661
+  },
+  "3_AUTO_auto_priority": {
+    "tagged_started": 0.0,
+    "tagged_commissioned": 0.0,
+    "tagged_unfinished": 0.0,
+    "total_commissioned": 0.1624890802896481
+  },
+  "3_REN_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.03938238940131029,
+    "tagged_unfinished": 0.010617610598689717,
+    "total_commissioned": 0.5173975341919661
+  },
+  "3_REN_ren_priority": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.0396809474329034,
+    "tagged_unfinished": 0.0103190525670966,
+    "total_commissioned": 0.8723059880942846
+  },
+  "4_AUTO_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.026849100381520493,
+    "tagged_unfinished": 0.02315089961847951,
+    "total_commissioned": 0.34800163204842816
+  },
+  "4_AUTO_auto_priority": {
+    "tagged_started": 0.0,
+    "tagged_commissioned": 0.0,
+    "tagged_unfinished": 0.0,
+    "total_commissioned": 0.1281884960226224
+  },
+  "4_REN_native": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.026849100381520493,
+    "tagged_unfinished": 0.02315089961847951,
+    "total_commissioned": 0.34800163204842816
+  },
+  "4_REN_ren_priority": {
+    "tagged_started": 0.05,
+    "tagged_commissioned": 0.027172505278106635,
+    "tagged_unfinished": 0.022827494721893368,
+    "total_commissioned": 0.5678147680742341
+  }
+}

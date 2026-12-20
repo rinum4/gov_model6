@@ -1,0 +1,3117 @@
+{
+  "manifest": "474bbfd8141b8ee7eba8c06cb2924c14c4716918e25212fc6c50ebd2025d2f96",
+  "cells": [
+    {
+      "cell": 1,
+      "energy": 0.9,
+      "tau": 1.25,
+      "classes": {
+        "AUTO": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "auto_priority"
+              ],
+              [
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.03938238940131029,
+                    "tagged_unfinished": 0.010617610598689715,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.5173975341919662,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.3969109420212617,
+                      "B2": 0.0,
+                      "D": 0.001971922301315013,
+                      "H": 0,
+                      "K": 0.5127322357490377,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 95.18470894657435
+                    },
+                    "window_totals": {
+                      "E_f_clean": 0.9674047265958545,
+                      "E_r_used": 0.12831674483397437,
+                      "R_use": 1.4511070898937817,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "auto_priority": {
+                "terminal": [
+                  "terminal_miss",
+                  "UNREACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 0,
+                  "measurements": {
+                    "tagged_started": 0.0,
+                    "tagged_commissioned": 0.0,
+                    "tagged_unfinished": 0.0,
+                    "total_started": 0.0,
+                    "total_commissioned": 0.16248908028964815,
+                    "stocks": {
+                      "A": 3.4309280496977594,
+                      "Apub": 1.7154640248488797,
+                      "B": 0.04007319518163767,
+                      "B2": 0.0,
+                      "D": 0.0007332001640071884,
+                      "H": 0,
+                      "K": 0.1879935596470032,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 94.05818047167496
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.1155609979124173,
+                      "E_r_used": 0.05012241600532001,
+                      "R_use": 1.6733414968686258,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "CRITERION_NOT_MET",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": 0.14815627131656273,
+              "E_r_used": -0.07819432882865436,
+              "R_use": 0.2222344069748441,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell1_AUTO",
+          "full_norm_paths": {
+            "native": true,
+            "auto_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        },
+        "REN": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "ren_priority"
+              ],
+              [
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.03938238940131029,
+                    "tagged_unfinished": 0.010617610598689715,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.5173975341919662,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.3969109420212617,
+                      "B2": 0.0,
+                      "D": 0.001971922301315013,
+                      "H": 0,
+                      "K": 0.5127322357490377,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 95.18470894657435
+                    },
+                    "window_totals": {
+                      "E_f_clean": 0.9674047265958545,
+                      "E_r_used": 0.12831674483397437,
+                      "R_use": 1.4511070898937817,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "ren_priority": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.03968094743290341,
+                    "tagged_unfinished": 0.010319052567096594,
+                    "total_started": 1.4234924014838852,
+                    "total_commissioned": 0.8723059880942848,
+                    "stocks": {
+                      "A": 1.7436359768123622,
+                      "Apub": 0.8718179884061811,
+                      "B": 0.7537486888608861,
+                      "B2": 0.0,
+                      "D": 0.0032106444386228385,
+                      "H": 0,
+                      "K": 0.8374709118510726,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 96.93686426599288
+                    },
+                    "window_totals": {
+                      "E_f_clean": 0.7120652201427422,
+                      "E_r_used": 0.2065110736626288,
+                      "R_use": 1.068097830214113,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "OBSERVED_FIXED_POLICY_CONTRAST",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": -0.2553395064531123,
+              "E_r_used": 0.07819432882865443,
+              "R_use": -0.3830092596796686,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell1_REN",
+          "full_norm_paths": {
+            "native": true,
+            "ren_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        }
+      },
+      "contrast": 0
+    },
+    {
+      "cell": 2,
+      "energy": 0.9,
+      "tau": 2.5,
+      "classes": {
+        "AUTO": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "auto_priority"
+              ],
+              [
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.026849100381520496,
+                    "tagged_unfinished": 0.023150899618479506,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.34800163204842816,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.5955791453029674,
+                      "B2": 0.0,
+                      "D": 0.001305459424888614,
+                      "H": 0,
+                      "K": 0.3402903572822469,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 94.87155031055889
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.0081691453854666,
+                      "E_r_used": 0.084214823636247,
+                      "R_use": 1.5122537180781996,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "auto_priority": {
+                "terminal": [
+                  "terminal_miss",
+                  "UNREACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 0,
+                  "measurements": {
+                    "tagged_started": 0.0,
+                    "tagged_commissioned": 0.0,
+                    "tagged_unfinished": 0.0,
+                    "total_started": 0.0,
+                    "total_commissioned": 0.12818849602262242,
+                    "stocks": {
+                      "A": 3.4309280496977594,
+                      "Apub": 1.7154640248488797,
+                      "B": 0.10364608058683093,
+                      "B2": 0.0,
+                      "D": 0.0005370107508062428,
+                      "H": 0,
+                      "K": 0.13824971715922266,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.89314623534582
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.128428887662288,
+                      "E_r_used": 0.036186807598268034,
+                      "R_use": 1.692643331493432,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "CRITERION_NOT_MET",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": 0.12025974227682146,
+              "E_r_used": -0.04802801603797896,
+              "R_use": 0.1803896134152323,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell2_AUTO",
+          "full_norm_paths": {
+            "native": true,
+            "auto_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        },
+        "REN": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "ren_priority"
+              ],
+              [
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.026849100381520496,
+                    "tagged_unfinished": 0.023150899618479506,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.34800163204842816,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.5955791453029674,
+                      "B2": 0.0,
+                      "D": 0.001305459424888614,
+                      "H": 0,
+                      "K": 0.3402903572822469,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 94.87155031055889
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.0081691453854666,
+                      "E_r_used": 0.084214823636247,
+                      "R_use": 1.5122537180781996,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "ren_priority": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.027172505278106628,
+                    "tagged_unfinished": 0.022827494721893375,
+                    "total_started": 1.4234924014838852,
+                    "total_commissioned": 0.5678147680742343,
+                    "stocks": {
+                      "A": 1.7436359768123622,
+                      "Apub": 0.8718179884061811,
+                      "B": 1.0875122100191041,
+                      "B2": 0.0,
+                      "D": 0.002073908098970988,
+                      "H": 0,
+                      "K": 0.5423309974052717,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 96.47558123029103
+                    },
+                    "window_totals": {
+                      "E_f_clean": 0.7807261679720954,
+                      "E_r_used": 0.1322428396742261,
+                      "R_use": 1.1710892519581428,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "OBSERVED_FIXED_POLICY_CONTRAST",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": -0.22744297741337127,
+              "E_r_used": 0.0480280160379791,
+              "R_use": -0.3411644661200568,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell2_REN",
+          "full_norm_paths": {
+            "native": true,
+            "ren_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        }
+      },
+      "contrast": 0
+    },
+    {
+      "cell": 3,
+      "energy": 1.8,
+      "tau": 1.25,
+      "classes": {
+        "AUTO": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "auto_priority"
+              ],
+              [
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.03938238940131029,
+                    "tagged_unfinished": 0.010617610598689715,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.5173975341919662,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.3969109420212617,
+                      "B2": 0.0,
+                      "D": 0.001971922301315013,
+                      "H": 0,
+                      "K": 0.5127322357490377,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.86353006144728
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.0474761741793233,
+                      "E_r_used": 0.12831674483397437,
+                      "R_use": 1.5712142612689846,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "auto_priority": {
+                "terminal": [
+                  "terminal_miss",
+                  "UNREACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 0,
+                  "measurements": {
+                    "tagged_started": 0.0,
+                    "tagged_commissioned": 0.0,
+                    "tagged_unfinished": 0.0,
+                    "total_started": 0.0,
+                    "total_commissioned": 0.16248908028964815,
+                    "stocks": {
+                      "A": 3.4309280496977594,
+                      "Apub": 1.7154640248488797,
+                      "B": 0.04007319518163767,
+                      "B2": 0.0,
+                      "D": 0.0007332001640071884,
+                      "H": 0,
+                      "K": 0.1879935596470032,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.69785895754944
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.1155609979124173,
+                      "E_r_used": 0.05012241600532001,
+                      "R_use": 1.6733414968686258,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "CRITERION_NOT_MET",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": 0.06808482373309399,
+              "E_r_used": -0.07819432882865436,
+              "R_use": 0.10212723559964121,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell3_AUTO",
+          "full_norm_paths": {
+            "native": true,
+            "auto_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        },
+        "REN": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "ren_priority"
+              ],
+              [
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.03938238940131029,
+                    "tagged_unfinished": 0.010617610598689715,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.5173975341919662,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.3969109420212617,
+                      "B2": 0.0,
+                      "D": 0.001971922301315013,
+                      "H": 0,
+                      "K": 0.5127322357490377,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.86353006144728
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.0474761741793233,
+                      "E_r_used": 0.12831674483397437,
+                      "R_use": 1.5712142612689846,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "ren_priority": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.03968094743290341,
+                    "tagged_unfinished": 0.010319052567096594,
+                    "total_started": 1.4234924014838852,
+                    "total_commissioned": 0.8723059880942848,
+                    "stocks": {
+                      "A": 1.7436359768123622,
+                      "Apub": 0.8718179884061811,
+                      "B": 0.7537486888608861,
+                      "B2": 0.0,
+                      "D": 0.0032106444386228385,
+                      "H": 0,
+                      "K": 0.8374709118510726,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 94.65482800986409
+                    },
+                    "window_totals": {
+                      "E_f_clean": 0.8722081153096795,
+                      "E_r_used": 0.2065110736626288,
+                      "R_use": 1.308312172964519,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "OBSERVED_FIXED_POLICY_CONTRAST",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": -0.1752680588696438,
+              "E_r_used": 0.07819432882865443,
+              "R_use": -0.2629020883044655,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell3_REN",
+          "full_norm_paths": {
+            "native": true,
+            "ren_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        }
+      },
+      "contrast": 0
+    },
+    {
+      "cell": 4,
+      "energy": 1.8,
+      "tau": 2.5,
+      "classes": {
+        "AUTO": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "native",
+                "auto_priority"
+              ],
+              [
+                "native",
+                "auto_priority"
+              ],
+              [
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ],
+              [
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "auto_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.026849100381520496,
+                    "tagged_unfinished": 0.023150899618479506,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.34800163204842816,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.5955791453029674,
+                      "B2": 0.0,
+                      "D": 0.001305459424888614,
+                      "H": 0,
+                      "K": 0.3402903572822469,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.55037142543165
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.0882405929689352,
+                      "E_r_used": 0.084214823636247,
+                      "R_use": 1.6323608894534027,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "auto_priority": {
+                "terminal": [
+                  "terminal_miss",
+                  "UNREACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 0,
+                  "measurements": {
+                    "tagged_started": 0.0,
+                    "tagged_commissioned": 0.0,
+                    "tagged_unfinished": 0.0,
+                    "total_started": 0.0,
+                    "total_commissioned": 0.12818849602262242,
+                    "stocks": {
+                      "A": 3.4309280496977594,
+                      "Apub": 1.7154640248488797,
+                      "B": 0.10364608058683093,
+                      "B2": 0.0,
+                      "D": 0.0005370107508062428,
+                      "H": 0,
+                      "K": 0.13824971715922266,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.53282472122024
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.128428887662288,
+                      "E_r_used": 0.036186807598268034,
+                      "R_use": 1.692643331493432,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "CRITERION_NOT_MET",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": 0.040188294693352944,
+              "E_r_used": -0.04802801603797896,
+              "R_use": 0.060282442040029194,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell4_AUTO",
+          "full_norm_paths": {
+            "native": true,
+            "auto_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        },
+        "REN": {
+          "status": "REACHABLE",
+          "audit": {
+            "status": "REACHABLE",
+            "frontier": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "native",
+                "ren_priority"
+              ],
+              [
+                "native",
+                "ren_priority"
+              ],
+              [
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "native"
+              ]
+            ],
+            "all_certified_positive_paths": [
+              [
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native",
+                "native"
+              ],
+              [
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority",
+                "ren_priority"
+              ]
+            ],
+            "fixed": {
+              "native": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.026849100381520496,
+                    "tagged_unfinished": 0.023150899618479506,
+                    "total_started": 0.7117462007419426,
+                    "total_commissioned": 0.34800163204842816,
+                    "stocks": {
+                      "A": 2.587282013255061,
+                      "Apub": 1.2936410066275306,
+                      "B": 0.5955791453029674,
+                      "B2": 0.0,
+                      "D": 0.001305459424888614,
+                      "H": 0,
+                      "K": 0.3402903572822469,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 93.55037142543165
+                    },
+                    "window_totals": {
+                      "E_f_clean": 1.0882405929689352,
+                      "E_r_used": 0.084214823636247,
+                      "R_use": 1.6323608894534027,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              },
+              "ren_priority": {
+                "terminal": [
+                  "goal",
+                  "REACHABLE"
+                ],
+                "sample": {
+                  "functional": 1,
+                  "joint_goal": 1,
+                  "measurements": {
+                    "tagged_started": 0.05,
+                    "tagged_commissioned": 0.027172505278106628,
+                    "tagged_unfinished": 0.022827494721893375,
+                    "total_started": 1.4234924014838852,
+                    "total_commissioned": 0.5678147680742343,
+                    "stocks": {
+                      "A": 1.7436359768123622,
+                      "Apub": 0.8718179884061811,
+                      "B": 1.0875122100191041,
+                      "B2": 0.0,
+                      "D": 0.002073908098970988,
+                      "H": 0,
+                      "K": 0.5423309974052717,
+                      "K_base": 0.55,
+                      "P": 1,
+                      "Ph": 5.344886141882177,
+                      "Q": 0,
+                      "R": 94.1935449741622
+                    },
+                    "window_totals": {
+                      "E_f_clean": 0.9408690631390326,
+                      "E_r_used": 0.1322428396742261,
+                      "R_use": 1.4113035947085488,
+                      "G_other": 0.11734909466760696,
+                      "G_owner": 0.020708663764871817,
+                      "F_other": 0.19125,
+                      "F_owner": 0.03375,
+                      "S_other": 0.10625,
+                      "S_owner": 0.01875,
+                      "E_other": 0.1275,
+                      "E_owner": 0.0225
+                    }
+                  }
+                }
+              }
+            },
+            "work": {
+              "physical_steps": 128,
+              "verifier_calls": 128,
+              "native_anchors": 128
+            },
+            "nodes": 17
+          },
+          "spec": {
+            "target": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.3825,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0675,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.6120000000000001,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.108,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.26775,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.04725,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.34425,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.060750000000000005,
+                "eta": 1e-09
+              }
+            ],
+            "path": [
+              {
+                "field": "G_other",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.2125,
+                "eta": 1e-09
+              },
+              {
+                "field": "G_owner",
+                "unit": "G/yr",
+                "op": ">=",
+                "threshold": 0.0375,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_other",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.34,
+                "eta": 1e-09
+              },
+              {
+                "field": "F_owner",
+                "unit": "F/yr",
+                "op": ">=",
+                "threshold": 0.06,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_other",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.14875,
+                "eta": 1e-09
+              },
+              {
+                "field": "S_owner",
+                "unit": "S/yr",
+                "op": ">=",
+                "threshold": 0.02625,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_other",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.19125,
+                "eta": 1e-09
+              },
+              {
+                "field": "E_owner",
+                "unit": "E/yr",
+                "op": ">=",
+                "threshold": 0.03375,
+                "eta": 1e-09
+              },
+              {
+                "field": "R",
+                "unit": "R_stock",
+                "op": ">=",
+                "threshold": 0.1,
+                "eta": 1e-09
+              }
+            ],
+            "mode": "terminal",
+            "window": 0.25
+          },
+          "comparison": {
+            "status": "OBSERVED_FIXED_POLICY_CONTRAST",
+            "delivery_preserved": true,
+            "window_deltas_priority_minus_native": {
+              "E_f_clean": -0.14737152982990254,
+              "E_r_used": 0.0480280160379791,
+              "R_use": -0.22105729474485392,
+              "G_other": 0.0,
+              "G_owner": 0.0,
+              "F_other": 0.0,
+              "F_owner": 0.0,
+              "S_other": 0.0,
+              "S_owner": 0.0,
+              "E_other": 0.0,
+              "E_owner": 0.0
+            }
+          },
+          "witness": [
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native",
+            "native"
+          ],
+          "evidence": "evidence/cell4_REN",
+          "full_norm_paths": {
+            "native": true,
+            "ren_priority": true
+          },
+          "actual_work": {
+            "physical_steps": 256,
+            "preparation_steps": 0,
+            "E2_calls": 256,
+            "native_anchors": 256
+          }
+        }
+      },
+      "contrast": 0
+    }
+  ],
+  "counts": {
+    "physical_steps": 2048,
+    "preparation_steps": 96,
+    "E2_calls": 2048,
+    "native_anchors": 2048
+  },
+  "elapsed_seconds": 263.541,
+  "storage_bytes": 108960249
+}

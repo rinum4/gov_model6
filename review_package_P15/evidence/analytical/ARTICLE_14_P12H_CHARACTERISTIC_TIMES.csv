@@ -1,0 +1,22 @@
+id,domain,scenario,h_years,t50_years,t90_years,t95_years,estimate_low_years,estimate_high_years,evidence_class,interpretation
+REN_BUILD_FAST,construction,tau_1.25,0.03125,0.875,2.84375,3.71875,,,CONDITIONAL_EXACT,Ввод одиночной когорты от открытия после её зачисления
+REN_BUILD_SLOW,construction,tau_2.5,0.03125,1.75,5.75,7.46875,,,CONDITIONAL_EXACT,Ввод одиночной когорты от открытия после её зачисления
+AUTO_FULL_REPAIR,capital,A_and_Apub_d_1_over_9,0.03125,6.25,20.6875,26.9375,,,CONDITIONAL_EXACT,Реакция запаса на постоянный вход при полном ремонте
+AUTO_NO_REPAIR,capital,A_and_Apub_d_1_over_9_plus_0.1,0.03125,3.28125,10.875,14.15625,,,CONDITIONAL_EXACT,Реакция запаса на постоянный вход при нулевом ремонте
+REN_FULL_REPAIR,capital,K_d_1_over_8,0.03125,5.5625,18.40625,23.9375,,,CONDITIONAL_EXACT,Реакция запаса на постоянный ввод уже построенного REN
+REN_NO_REPAIR,capital,K_d_1_over_8_plus_0.12,0.03125,2.84375,9.375,12.1875,,,CONDITIONAL_EXACT,Реакция запаса на постоянный ввод уже построенного REN
+AUTO_ILLUSTRATIVE_THRESHOLD,capital,constant_install_0.01_delta_0.01,0.03125,,,,1.0625,1.125,ANALYTICAL_ILLUSTRATION,Первое строгое превышение порога при полном и нулевом ремонте
+REN_ILLUSTRATIVE_THRESHOLD_FAST,capital,constant_start_0.01_delta_0.01_tau_1.25,0.03125,,,,2.15625,2.28125,ANALYTICAL_ILLUSTRATION,Первое строгое превышение порога при полном и нулевом ремонте
+REN_ILLUSTRATIVE_THRESHOLD_SLOW,capital,constant_start_0.01_delta_0.01_tau_2.5,0.03125,,,,2.84375,3.0625,ANALYTICAL_ILLUSTRATION,Первое строгое превышение порога при полном и нулевом ремонте
+FILTER,information,normalized_step_input,0.03125,0.375,1.15625,1.5,,,CONDITIONAL_EXACT,Время отклика фильтра до добавления лага и календаря
+OBS_LAG,information,S01_registered,0.03125,,,,0.5,0.5,EXACT_CONTRACT,Возраст отчёта на активном пересмотре
+REVIEW_ALIGNMENT,information,S01_registered,0.03125,,,,0,0.25,EXACT_CONTRACT,Правая граница ожидания пересмотра открыта после допуска по абсолютному времени
+FOSSIL_EARLIEST,stock,P12L_NEW01,0.03125,,,,14.59375,,NECESSARY_BOUND,Самое раннее возможное закрытие с исчерпанием от общего открытия
+PH_EARLIEST,stock,P12L_NEW01,0.03125,,,,9.65625,,NECESSARY_BOUND,Самое раннее возможное закрытие с исчерпанием от общего открытия
+FOSSIL_FROZEN_DRAW,stock,P12L_terminal_fixed_paths,,,,,13.814609,22.689135,EMPIRICAL_EXTRAPOLATION,Остаточный срок от закрытия при постоянном среднем расходе последнего квартала
+PH_FROZEN_DRAW,stock,P12L_terminal_fixed_paths,,,,,7.635552,7.635552,EMPIRICAL_EXTRAPOLATION,Остаточный срок от закрытия при постоянном среднем расходе последнего квартала
+PH_PATH_TERMINAL,viability,F_path_50pct_and_terminal_90pct,0.03125,,,,,21.46875,NECESSARY_BOUND,Максимум на сетке по балансу Ph для обоих каталогов
+PH_FULL_PATH,viability,F_full_norm_all_steps,0.03125,,,,,10.8125,NECESSARY_BOUND,Максимум на сетке по балансу Ph для обоих каталогов
+PHYSICAL_OBSERVED,discrimination,P12L_fixed_contrasts,0.03125,,,,,2,ARCHIVE_OBSERVATION,Ввод и энергетический контраст наблюдаемы к двум годам
+FUNCTIONAL_VIOLATION,discrimination,P12L_fixed_paths,0.03125,,,,,,UNIDENTIFIED_AFTER_TWO_YEARS,В пределах двух лет проверенные траектории прошли критерий
+CLASS_SEPARATION,discrimination,P12L_native_AUTO_and_native_REN,0.03125,,,,,,UNKNOWN,Общий нативный свидетель для зарегистрированной цели и общая граница Ph

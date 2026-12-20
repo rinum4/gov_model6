@@ -1,0 +1,43 @@
+{
+  "T": 16,
+  "arms": [
+    "OFF",
+    "PRIOR_ONLY",
+    "D",
+    "C"
+  ],
+  "audit": "local rank <16",
+  "audit_histories": 1024,
+  "clean_replay_ids": [
+    0,
+    16,
+    7500,
+    7999
+  ],
+  "dense": "local rank 0",
+  "hashes": {
+    "EXECUTION_LOCK.json": "27cae9ccf888dd344c30e2b39209aa6a942033885316dccff01e4b842b73cb7e",
+    "MAIN_8000_PROPOSED_FREEZE.json": "ec75de82db71953caece700764fc915a3775c2f91519e930f75090294c4c4917",
+    "MAIN_WORLDS.json": "6ab10fe8df04b94f00388a93b27b9c065e67e95efa8fec8f93e81fbd8226454f",
+    "WORLD_REGISTRY.csv": "e0eb39873842f3bf139c5d0bd81740f3fd5b7d9eaaca2e749e00d42ab9883fe2",
+    "freeze.py": "5c3ed3152ed6bbdf3f8b17665c3b0762844bae85b2e5f1554171e10f6466e8c9",
+    "launch_main.py": "f923181e7566821ca3776099c01948ba2905f5442e8f4bf7858c0ecafb7f8ce8",
+    "main_worker.py": "ca69ae42ef05bc7f29b69be0ceda22820dad62663f3de110d6e8484adeeb0bdf"
+  },
+  "main_histories": 32000,
+  "policy": "PHYSICAL_ONLY",
+  "runtime": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]"
+  },
+  "seed": "V94P-128-S01-20261119",
+  "source": "d1f3fb4a7c14e2bf111d20f65d325384627ce80d4d8e6d97b7f3715d91172973",
+  "status": "FROZEN_BEFORE_OUTCOMES",
+  "steps": [
+    0.03125,
+    0.015625
+  ],
+  "utc": "2026-11-19T04:22:36.170332+00:00",
+  "worker_count": 8,
+  "worlds": 8000
+}

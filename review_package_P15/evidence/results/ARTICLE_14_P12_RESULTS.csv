@@ -1,0 +1,46 @@
+subfamily,role,unit,endpoint,status,value,evidence
+S02A,diagnostic,6 archived worlds,first activation,CONFIRMED,"{""confirmed_worlds"":6}",S02A.json.gz
+S02B,confirmatory_addressed,P12_S02B_NEW01,H1 witness,SUPPORTED_LOCAL,"{""native"":""FEASIBLE"",""isolated_faults_verified"":true}",S02B.json.gz
+S02C,confirmatory_addressed,P12_S02C_NEW01,CG,NULL,"{""desired_AUTO_install_rate"":0.0,""desired_G_bonus_other"":0.0,""desired_G_bonus_owner"":0.0,""desired_REN_start_rate"":0.0}",S02C_CG.json.gz
+S02C,confirmatory_addressed,P12_S02C_NEW01,owner_floor,NULL,"{""desired_AUTO_install_rate"":0.0,""desired_G_bonus_other"":0.0,""desired_G_bonus_owner"":0.0,""desired_REN_start_rate"":0.0}",S02C_owner_floor.json.gz
+S02C,confirmatory_addressed,P12_S02C_NEW01,reserve,CHANGED,"{""desired_AUTO_install_rate"":-1.2424242424242422,""desired_G_bonus_other"":0.0,""desired_G_bonus_owner"":0.0,""desired_REN_start_rate"":0.0}",S02C_reserve.json.gz
+S02C,confirmatory_addressed,P12_S02C_NEW01,selector,CHANGED,"{""desired_AUTO_install_rate"":-0.7045454545454545,""desired_G_bonus_other"":0.0,""desired_G_bonus_owner"":0.0,""desired_REN_start_rate"":0.562818152923566}",S02C_selector.json.gz
+S03-1,confirmatory_addressed,P12_S03_NEW01,G,DEMONSTRATED,"[""A"",""Apub"",""B"",""R""]",S03-1_pair.json.gz
+S03-1,confirmatory_addressed,P12_S03_NEW01,G/F/S/E,DEMONSTRATED,"[""A"",""Apub"",""B"",""R""]",S03-1_pair.json.gz
+S03-2,confirmatory_addressed,P12_S03_NEW01,common full action,SEPARATED,"{""zero_control"":""NONSEPARATING"",""reason"":null}",S03-2.json.gz
+S03-3,confirmatory_addressed,P12_S03_NEW01,AUTO K_AUTO/yr gap,UNKNOWN,"{""bounds"":[{""lower"":0.7045454535454544,""upper"":2.569721216930762,""units"":""K_AUTO/yr""},{""lower"":0.7045454535454544,""upper"":2.5893661133828543,""units"":""K_AUTO/yr""}],""comparison"":{""status"":""UNKNOWN"",""a_minus_b_lower"":-1.8848206598373998,""b_minus_a_lower"":-1.8651757633853077,""delta"":0.01}}",S03-3.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,AUTO,DIFFERENCE_WITHOUT_REGISTERED_PATTERN,"{""deltas"":[0.1740106181149743,0.16923532567935506],""threshold"":0.01,""finding"":""DIFFERENCE_WITHOUT_REGISTERED_PATTERN""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,R,LOCAL_NULL,"{""deltas"":[-0.005351436933239029,-0.046186660199808216],""threshold"":1.0693309355454286,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,REN_commission,DIFFERENCE_WITHOUT_REGISTERED_PATTERN,"{""deltas"":[-0.042487709998468376,-0.0441902536912977],""threshold"":0.01,""finding"":""DIFFERENCE_WITHOUT_REGISTERED_PATTERN""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,G_other,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.00425,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,G_owner,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.00075,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,F_other,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.0068,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,F_owner,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.0012,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,S_other,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.0029749999999999998,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,S_owner,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.000525,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,E_other,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.0038250000000000003,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04A,confirmatory_addressed,P12_S04A_NEW01,E_owner,LOCAL_NULL,"{""deltas"":[0.0,0.0],""threshold"":0.000675,""finding"":""LOCAL_NULL""}",S04A_native.json.gz;S04A_auto_priority.json.gz
+S04B,confirmatory_addressed,E×1;τ×0.5,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_1_AUTO.json.gz
+S04B,confirmatory_addressed,E×1;τ×0.5,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_1_REN.json.gz
+S04B,confirmatory_addressed,E×1;τ×0.5,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":null}",
+S04B,confirmatory_addressed,E×1;τ×1,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_2_AUTO.json.gz
+S04B,confirmatory_addressed,E×1;τ×1,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_2_REN.json.gz
+S04B,confirmatory_addressed,E×1;τ×1,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":null}",
+S04B,confirmatory_addressed,E×2;τ×0.5,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_3_AUTO.json.gz
+S04B,confirmatory_addressed,E×2;τ×0.5,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_3_REN.json.gz
+S04B,confirmatory_addressed,E×2;τ×0.5,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":null}",
+S04B,confirmatory_addressed,E×2;τ×1,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_4_AUTO.json.gz
+S04B,confirmatory_addressed,E×2;τ×1,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S04B_4_REN.json.gz
+S04B,confirmatory_addressed,E×2;τ×1,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":null}",
+S05A,exploratory,E×1;τ×0.5,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_1_AUTO.json.gz
+S05A,exploratory,E×1;τ×0.5,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_1_REN.json.gz
+S05A,exploratory,E×1;τ×0.5,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":""UNKNOWN_NO_EXTERNAL_CERTIFICATE""}",
+S05A,exploratory,E×1;τ×1,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_2_AUTO.json.gz
+S05A,exploratory,E×1;τ×1,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_2_REN.json.gz
+S05A,exploratory,E×1;τ×1,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":""UNKNOWN_NO_EXTERNAL_CERTIFICATE""}",
+S05A,exploratory,E×2;τ×0.5,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_3_AUTO.json.gz
+S05A,exploratory,E×2;τ×0.5,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_3_REN.json.gz
+S05A,exploratory,E×2;τ×0.5,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":""UNKNOWN_NO_EXTERNAL_CERTIFICATE""}",
+S05A,exploratory,E×2;τ×1,Phi / AUTO,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_4_AUTO.json.gz
+S05A,exploratory,E×2;τ×1,Phi / REN,REACHABLE,"{""tree"":{""nodes"":7,""leaves"":4},""full_norm_path_observed"":true,""reason"":null}",S05A_4_REN.json.gz
+S05A,exploratory,E×2;τ×1,class contrast,RESOLVED,"{""contrast"":0,""physical_classification"":""UNKNOWN_NO_EXTERNAL_CERTIFICATE""}",
